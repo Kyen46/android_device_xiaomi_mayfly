@@ -27,3 +27,18 @@ TARGET_RECOVERY_UI_MARGIN_HEIGHT := 100
 
 # Include proprietary files
 include vendor/xiaomi/mayfly/BoardConfigVendor.mk
+
+AB_OTA_PARTITIONS := \
+    boot \
+    dtbo \
+    odm \
+    product \
+    recovery \
+    system \
+    system_dlkm \
+    system_ext \
+    vbmeta \
+    vbmeta_system \
+    vendor \
+    vendor_boot \
+    vendor_dlkm
