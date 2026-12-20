@@ -1,5 +1,8 @@
+// The old mi_display interface was removed from the sm8450 6.6 kernel.
+// Keep this source for reference, but do not build the obsolete extension.
 cc_library_static {
     name: "libsensor-notifier-ext-light",
+    enabled: false,
     vendor: true,
     srcs: [
         "RawLightNotifier.cpp",
