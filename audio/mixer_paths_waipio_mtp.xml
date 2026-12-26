@@ -1984,6 +1984,16 @@
         <ctl name="TX DMIC MUX2" value="DMIC3" />
     </path>
 
+    <path name="speaker-top">
+        <ctl name="aw_dev_0_prof" value="Music" />
+        <ctl name="aw_dev_0_switch" value="Enable" />
+    </path>
+
+    <path name="speaker-bot">
+        <ctl name="aw_dev_1_prof" value="Music" />
+        <ctl name="aw_dev_1_switch" value="Enable" />
+    </path>
+
     <path name="speaker">
         <ctl name="aw_dev_0_switch" value="Enable" />
         <ctl name="aw_dev_1_switch" value="Enable" />
