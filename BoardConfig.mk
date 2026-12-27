@@ -28,6 +28,9 @@ TARGET_RECOVERY_UI_MARGIN_HEIGHT := 100
 # Include proprietary files
 include vendor/xiaomi/mayfly/BoardConfigVendor.mk
 
+# Include tipc.ko
+BOARD_SYSTEM_KERNEL_MODULES_LOAD := tipc.ko
+
 AB_OTA_PARTITIONS := \
     boot \
     dtbo \
